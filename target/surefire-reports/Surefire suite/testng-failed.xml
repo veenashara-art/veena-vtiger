@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="testCaseRepo.TC_006">
+        <methods>
+          <include name="closeDBConnection"/>
+          <include name="logoutOperation"/>
+          <include name="ORG_003"/>
+          <include name="loginOperation"/>
+          <include name="browserLaunch"/>
+          <include name="closeBrowser"/>
+          <include name="createDBConnection"/>
+        </methods>
+      </class> <!-- testCaseRepo.TC_006 -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
